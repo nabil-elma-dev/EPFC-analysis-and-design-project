@@ -1,0 +1,58 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+package javafx {
+    abstract class Application
+    class VBox
+}
+
+javafx.VBox -[hidden]-- javafx.Application
+
+package counter {
+    class CounterApp extends javafx.Application {
+        -- Methodes --
+        + start(Stage) : void
+        + main(String []) : void
+    }
+
+    package View {
+        class CounterView extends javafx.VBox {
+            -- Attributes --
+            - counter: Counter
+
+            -- Constructor --
+            + CounterView(Counter)
+        }
+
+        class MainView extends javafx.VBox {
+            -- Attributes --
+            - counter: Counter
+
+            -- Constructor --
+            + MainView(Counter)
+        }
+    }
+
+    package Model {
+        class Counter {
+        -- Attributes --
+            - value: Integer
+            - name: String
+
+        -- methods --
+            + getName(): String
+            + setName(string): String
+            + getValue(): int
+
+            + increment(): void
+            + upperBoundReached(): boolean
+
+            + decrement(): void
+            + lowerBoundReached(): boolean
+
+            + isValidName(string): boolean
+        }
+    }
+}
+
+@enduml
