@@ -88,7 +88,6 @@ public class CounterView extends VBox {
 
     // Handling events
     private void eventsManager() {
-        refresh();
         // Click on "+"
         plus.setOnAction((ActionEvent increment) -> {
             counter.increment();
@@ -109,9 +108,12 @@ public class CounterView extends VBox {
 
         // Type on txtField
         txtMyCounter.setOnKeyTyped((KeyEvent type) -> {
-            boolean isInvalid = txtMyCounter.getText().trim().length() < Counter.MIN_LENGTH;
+            if (Counter.isValidName(txtMyCounter.getText())) {
+                counter.setName(txtMyCounter.getText());
+            }
             errorMessage.setVisible(!Counter.isValidName(txtMyCounter.getText().trim()));
             errorMessage.setManaged(!Counter.isValidName(txtMyCounter.getText().trim()));
+            refresh();
         });
     }
 }

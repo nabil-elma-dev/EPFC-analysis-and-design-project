@@ -1,0 +1,28 @@
+@startuml
+'https://plantuml.com/sequence-diagram
+
+hide footbox
+skinparam shadowing false
+
+Actor "Client" as Client
+participant "CounterView" as CounterView
+participant "counter : Counter object" as counter
+
+activate counter
+counter -> counter : declaring Counter Object "counter"
+
+activate CounterView
+CounterView -> CounterView : construct
+
+counter -> CounterView : this.counter receives counter
+
+activate Client
+Client -> CounterView : keyboard type
+
+ref over CounterView, counter
+    eventsManager() : void
+end ref
+
+CounterView -> Client : show new view
+
+@enduml

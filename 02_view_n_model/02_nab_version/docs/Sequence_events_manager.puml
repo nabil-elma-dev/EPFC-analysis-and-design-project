@@ -1,0 +1,35 @@
+@startuml
+'https://plantuml.com/sequence-diagram
+hide footbox
+skinparam shadowing false
+
+participant "counter : Counter object" as counter
+participant "CounterView" as CounterView
+participant "Counter"  as Counter
+
+activate CounterView
+activate counter
+
+alt event == plus button pressed
+    CounterView -> counter : increment() : void
+    CounterView -> CounterView : adapting label's text (counter.getValue())
+    CounterView -> CounterView : setDisable according to boolean counter.upperBoundReache()
+    CounterView -> CounterView : refresh()
+else event == minus button pressed
+    CounterView -> counter : decrement() : void
+    CounterView -> CounterView : adapting label's text (counter.getValue())
+    CounterView -> CounterView : setDisable according to boolean counter.lowerBoundReache()
+    CounterView -> CounterView : refresh()
+else event == key pressed
+
+    alt name length >= 3
+        CounterView -> counter : setName(String) : void
+    end alt
+
+    activate Counter
+        CounterView -> Counter : static isValidName() : boolean
+        Counter -> CounterView : setVisible and setManaged error based on result
+    deactivate Counter
+    CounterView -> CounterView : refresh() : void
+end alt
+@enduml
