@@ -17,6 +17,6 @@ class Counter {
     + decrement(): void
     + lowerBoundReached(): boolean
 
-    + isValidName(string): boolean
+    + {static} isValidName(string): boolean
 }
 @enduml

@@ -50,7 +50,7 @@ package counter {
             + decrement(): void
             + lowerBoundReached(): boolean
 
-            + isValidName(string): boolean
+            + {static} isValidName(string): boolean
         }
     }
 }

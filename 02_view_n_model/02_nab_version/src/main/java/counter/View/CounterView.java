@@ -81,7 +81,7 @@ public class CounterView extends VBox {
     private void refresh() {
         minus.setDisable(counter.lowerBoundReached());
         plus.setDisable(counter.upperBoundReached());
-        errorMessage.setVisible(Counter.isValidName(txtMyCounter.getText()));
+        errorMessage.setVisible(!Counter.isValidName(txtMyCounter.getText()));
         errorMessage.setManaged(!Counter.isValidName(txtMyCounter.getText()));
     }
 
