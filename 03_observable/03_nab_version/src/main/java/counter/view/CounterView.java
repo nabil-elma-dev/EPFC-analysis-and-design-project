@@ -1,6 +1,7 @@
 package counter.view;
 
 import counter.model.Counter;
+import counter.tools.Logger;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
@@ -24,6 +25,7 @@ public class CounterView extends VBox implements Observer {
     private final Button btnMinus = new Button("-");
     private final Label errName = new Label();
     private final TextField txtName = new TextField();
+    private final Logger log = new Logger();
 
     private boolean isValidName = true;
 
@@ -32,6 +34,7 @@ public class CounterView extends VBox implements Observer {
 
         // CounterView can observe changes in the counter and adapt itself accordingly.
         counter.addObserver(this);
+        counter.addObserver(log);
 
         this.getChildren().add(layoutControls());
         addListeners();

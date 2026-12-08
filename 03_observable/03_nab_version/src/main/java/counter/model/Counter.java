@@ -57,6 +57,6 @@ public class Counter extends Observable {
 
     private void notifyObservers(CounterChangeType type) {
         setChanged();
-        super.notifyObservers(type);
+        super.notifyObservers(type); // calling method from super class Observable
     }
 }
