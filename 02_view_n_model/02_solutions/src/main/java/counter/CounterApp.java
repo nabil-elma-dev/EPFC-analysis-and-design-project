@@ -1,0 +1,30 @@
+package counter;
+
+import counter.model.Counter;
+import counter.view.MainView;
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+
+public class CounterApp extends Application {
+
+    @Override
+    public void start(Stage stage) {
+        Counter model = new Counter("My Counter");
+        MainView view = new MainView(model);
+
+        createScene(stage, view);
+        stage.show();
+    }
+
+    private void createScene(Stage stage, MainView view) {
+        Scene scene = new Scene(view);
+        stage.setTitle("Counter");
+        stage.setHeight(160);
+        stage.setScene(scene);
+    }
+
+    public static void main(String[] args) {
+        launch();
+    }
+}

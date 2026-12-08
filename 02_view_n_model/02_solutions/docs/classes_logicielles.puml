@@ -1,0 +1,55 @@
+@startuml
+
+skinparam Shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Consolas
+!pragma useIntermediatePackages false
+
+class counter.model.Counter {
+    -name: String
+    -value: int
+    __
+    ..handle name..
+    +getName(): String
+    +setName(String): void
+    ..handle value..
+    +getValue(): int
+    +increment(): void
+    +decrement(): void
+    +isMin(): boolean
+    +isMax(): boolean
+    .. tool ..
+    {static} isValidName(string): bool
+}
+
+class counter.CounterApp {
+    +start(Stage): void
+    +{static}main(String[]): void
+}
+
+class counter.view.MainView {
+    +MainView(Counter)
+}
+
+class counter.view.CounterView {
+    +CounterView(Counter)
+}
+
+package "javafx.*" {
+    class Application
+    class VBox
+}
+
+Application <|-- CounterApp
+VBox <|-- MainView
+VBox <|-- CounterView
+
+CounterApp ..> Counter : <<create>>
+CounterApp .> MainView : <<create>>
+
+MainView *-r-> "1" CounterView
+
+MainView ..> Counter : <<use>>
+CounterView *--> "1" Counter
+
+@enduml

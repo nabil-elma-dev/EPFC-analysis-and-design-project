@@ -1,0 +1,65 @@
+@startuml
+
+skinparam Shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Consolas
+
+actor User
+participant "txtName: TextField" as txtName
+participant "errName: Label" as errName
+participant ": CounterView" as CounterView
+participant "counter: Counter" as CounterObj
+participant "Counter" as CounterClass
+
+note over CounterView : constructor
+activate CounterView
+CounterView -> txtName ** : new
+CounterView -> errName ** : new
+
+CounterView -> txtName ++ : setOnKeyTyped(eventHandler)
+note right : ajoute un gestionnaire\nd'événement (ici une lambda)
+return
+deactivate CounterView
+deactivate txtName
+
+User -> txtName ++ : key press
+note right : l'utilisateur presse une touche
+activate txtName
+txtName -> CounterView: handle(event)
+note right: le gestionnaire est appelé
+activate CounterView
+
+CounterView -> txtName ++ : name = getText()
+note right : récupère le texte du TextField
+return
+
+CounterView -> CounterClass ++ : <i>isValidName(name)</i>
+note left : demande au modèle si le nom est valide
+return boolean
+
+alt true
+    CounterView -> CounterObj ++ : setName(name)
+    note left : change le nom dans le modèle
+    return
+else false'
+    CounterView -> errName ++ : setVisible(true)
+    note right : rend visible l'erreur
+return
+
+CounterView -> errName ++ : setManaged(true)
+note right : rend <i>managée</i> l'erreur
+return
+end
+
+
+
+
+
+
+
+note over CounterView : rafraîchit les boutons et la valeur
+CounterView -> CounterView ++--: refresh()
+
+return
+
+@enduml

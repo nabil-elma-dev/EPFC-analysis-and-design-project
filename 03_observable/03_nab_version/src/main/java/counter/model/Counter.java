@@ -1,0 +1,50 @@
+package counter.model;
+
+import java.util.Random;
+
+public class Counter {
+    public static final int MAX_VALUE = 3;
+    private static final int NAME_MIN_LENGTH = 3;
+
+    public static boolean isValidName(String name) {
+        return name != null && name.trim().length() >= NAME_MIN_LENGTH;
+    }
+
+    private int value;
+    private String name;
+
+    public Counter(String name) {
+        setName(name);
+        value = new Random().nextInt(-MAX_VALUE, MAX_VALUE + 1);
+    }
+
+    public int getValue() {
+        return value;
+    }
+
+    public void increment() {
+        value = Math.min(MAX_VALUE, ++value);
+    }
+
+    public void decrement() {
+        value = Math.max(-MAX_VALUE, --value);
+    }
+
+    public boolean isMin() {
+        return value == -MAX_VALUE;
+    }
+
+    public boolean isMax() {
+        return value == MAX_VALUE;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public final void setName(String name) {
+        if (!isValidName(name)) throw new IllegalArgumentException("error length of : " + name);
+        this.name = name;
+    }
+
+}

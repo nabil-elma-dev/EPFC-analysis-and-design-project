@@ -1,0 +1,24 @@
+@startuml
+
+skinparam Shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Consolas
+
+class Counter {
+    name: string
+    value: int
+    __
+    .. handle name ..
+    getName(): string
+    setName(string)
+    .. handle value ..
+    getValue(): int
+    increment()
+    decrement()
+    isMin(): bool
+    isMax(): bool
+    .. tool ..
+    {static} isValidName(string): bool
+}
+
+@enduml
