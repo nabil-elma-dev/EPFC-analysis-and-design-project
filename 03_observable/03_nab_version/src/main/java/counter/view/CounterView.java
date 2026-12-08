@@ -13,7 +13,10 @@ import javafx.scene.paint.Color;
 import javafx.scene.text.Font;
 import javafx.scene.text.FontWeight;
 
-public class CounterView extends VBox {
+import java.util.Observable;
+import java.util.Observer;
+
+public class CounterView extends VBox implements Observer {
     private final Counter counter;
 
     private final Label lblValue = new Label();
@@ -26,6 +29,9 @@ public class CounterView extends VBox {
 
     public CounterView(Counter counter) {
         this.counter = counter;
+
+        // CounterView can observe changes in the counter and adapt itself accordingly.
+        counter.addObserver(this);
 
         this.getChildren().add(layoutControls());
         addListeners();
@@ -101,31 +107,32 @@ public class CounterView extends VBox {
     private void addListeners() {
         btnPlus.setOnAction(e -> {
             counter.increment();
-            refresh();
         });
 
         btnMinus.setOnAction(e -> {
             counter.decrement();
-            refresh();
         });
 
         txtName.setOnKeyTyped(e -> {
-            if (Counter.isValidName(txtName.getText())) {
+            isValidName = Counter.isValidName(txtName.getText());
+
+            if (isValidName) {
                 counter.setName(txtName.getText());
-                isValidName = true;
-            } else {
-                isValidName = false;
             }
+
             errName.setVisible(!isValidName);
             errName.setManaged(!isValidName);
-            refresh();
+            manageButtons();
         });
     }
 
     private void refresh() {
+        lblValue.setText(String.valueOf(counter.getValue()));
+    }
+
+    private void manageButtons() {
         btnMinus.setDisable(minusDisabled());
         btnPlus.setDisable(plusDisabled());
-        lblValue.setText(String.valueOf(counter.getValue()));
     }
 
     private boolean minusDisabled() {
@@ -134,5 +141,14 @@ public class CounterView extends VBox {
 
     private boolean plusDisabled() {
         return !isValidName || counter.isMax();
+    }
+
+    // update method (contract with Observer interface);
+    @Override
+    public void update(Observable o, Object arg) {
+        if(arg == Counter.CounterChangeType.VALUE_CHANGED) {
+            lblValue.setText(String.valueOf(counter.getValue()));
+        }
+        manageButtons();
     }
 }

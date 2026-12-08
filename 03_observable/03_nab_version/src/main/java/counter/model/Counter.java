@@ -1,8 +1,13 @@
 package counter.model;
 
+import java.util.Observable;
 import java.util.Random;
 
-public class Counter {
+public class Counter extends Observable {
+    public enum CounterChangeType {
+        VALUE_CHANGED, NAME_CHANGED
+    }
+
     public static final int MAX_VALUE = 3;
     private static final int NAME_MIN_LENGTH = 3;
 
@@ -24,10 +29,12 @@ public class Counter {
 
     public void increment() {
         value = Math.min(MAX_VALUE, ++value);
+        notifyObservers(CounterChangeType.VALUE_CHANGED);
     }
 
     public void decrement() {
         value = Math.max(-MAX_VALUE, --value);
+        notifyObservers(CounterChangeType.VALUE_CHANGED);
     }
 
     public boolean isMin() {
@@ -45,6 +52,11 @@ public class Counter {
     public final void setName(String name) {
         if (!isValidName(name)) throw new IllegalArgumentException("error length of : " + name);
         this.name = name;
+        notifyObservers(CounterChangeType.NAME_CHANGED);
     }
 
+    private void notifyObservers(CounterChangeType type) {
+        setChanged();
+        super.notifyObservers(type);
+    }
 }

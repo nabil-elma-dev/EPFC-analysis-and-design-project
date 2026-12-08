@@ -6,6 +6,7 @@ public class EnglishObserver implements Observer {
     public EnglishObserver(Model model) {
         this.model = model;
     }
+
     @Override
     public void update(Observable o, Object arg) {
         System.out.println("Model value has changed to " + model.getValue());
