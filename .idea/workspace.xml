@@ -2,41 +2,25 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="fc8fdc91-39b1-4b18-9b9d-f4a2c828bbe1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/02_view_n_model/02_initial_version/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_view_n_model/02_initial_version/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_view_n_model/02_initial_version/src/main/java/counter/CounterApp.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_view_n_model/02_initial_version/src/main/java/module-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_exercises.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/docs/classes_logicielles.puml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/docs/classes_logicielles.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/docs/classes_métier.puml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/docs/classes_métier.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/docs/sequence_change_name.puml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/docs/sequence_change_name.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/src/main/java/counter/CounterApp.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/src/main/java/counter/model/Counter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/src/main/java/counter/view/CounterView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/src/main/java/counter/view/MainView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_initial_version/src/main/java/module-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/docs/classes_logicielles.puml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/docs/classes_logicielles.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/docs/classes_métier.puml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/docs/classes_métier.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/docs/sequence_change_name.puml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/docs/sequence_change_name.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/src/main/java/counter/CounterApp.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/src/main/java/counter/model/Counter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/src/main/java/counter/view/CounterView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/src/main/java/counter/view/MainView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_nab_version/src/main/java/module-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03_observable/03_slides_french.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_initial_version/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_initial_version/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_initial_version/src/main/java/counter/CounterApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_initial_version/src/main/java/counter/model/Counter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_initial_version/src/main/java/counter/tools/Logger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_initial_version/src/main/java/counter/view/CounterView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_initial_version/src/main/java/counter/view/MainView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_initial_version/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_intro.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_nab_version/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_nab_version/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_nab_version/src/main/java/counter/CounterApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_nab_version/src/main/java/counter/model/Counter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_nab_version/src/main/java/counter/tools/Logger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_nab_version/src/main/java/counter/view/CounterView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_nab_version/src/main/java/counter/view/MainView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_nab_version/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/04_a_property/04_property.pdf" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/01_without_architecture/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/01_without_architecture/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/02_view_n_model/tuto_french.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/02_view_n_model/02_tuto_french.pdf" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,23 +44,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000032915175" />
-      <entry key="S10" value="1.0000573717479924" />
-      <entry key="S30" value="1.0385684951465315" />
-      <entry key="S60" value="1.1963886329361544" />
-      <entry key="M2" value="1.4431575712273845" />
-      <entry key="M5" value="1.7221431057146566" />
-      <entry key="M10" value="1.8497900362528714" />
-      <entry key="M15" value="1.897169339204224" />
-      <entry key="M30" value="1.9471902339045857" />
-      <entry key="H1" value="1.97323698753417" />
-      <entry key="H2" value="1.9865277429115564" />
-      <entry key="H4" value="1.9932410296154486" />
-      <entry key="D1" value="1.9988703192911592" />
-      <entry key="W1" value="1.9998385388535316" />
+      <entry key="MS100" value="1.876605721316035" />
+      <entry key="MS500" value="1.9740042685432408" />
+      <entry key="S2" value="1.9934367347173356" />
+      <entry key="S5" value="1.997369509823875" />
+      <entry key="S10" value="1.998741183434349" />
+      <entry key="S30" value="2.038112670683763" />
+      <entry key="S60" value="2.1961260585085114" />
+      <entry key="M2" value="2.442999195823006" />
+      <entry key="M5" value="2.722067506460291" />
+      <entry key="M10" value="2.8497494344347762" />
+      <entry key="M15" value="2.897141577925128" />
+      <entry key="M30" value="2.947175987235042" />
+      <entry key="H1" value="2.9732297689003087" />
+      <entry key="H2" value="2.986524109280716" />
+      <entry key="H4" value="2.9932392066594353" />
+      <entry key="D1" value="2.998870014606979" />
+      <entry key="W1" value="2.999838495306134" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -98,23 +82,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9659363289248456" />
-      <entry key="MS500" value="0.9930924954370359" />
-      <entry key="S2" value="0.9982686325973925" />
-      <entry key="S5" value="0.9993070962760434" />
-      <entry key="S10" value="0.9997108065335015" />
-      <entry key="S30" value="1.0384413944498363" />
-      <entry key="S60" value="1.1963013805380416" />
-      <entry key="M2" value="1.4430954146406783" />
-      <entry key="M5" value="1.7221098630909597" />
-      <entry key="M10" value="1.8497714978315818" />
-      <entry key="M15" value="1.897156505866521" />
-      <entry key="M30" value="1.9471835668155169" />
-      <entry key="H1" value="1.973233588790442" />
-      <entry key="H2" value="1.986526026905235" />
-      <entry key="H4" value="1.993240167411175" />
-      <entry key="D1" value="1.9988701750033206" />
-      <entry key="W1" value="1.999838518226557" />
+      <entry key="MS100" value="1.7233510336785625" />
+      <entry key="MS500" value="1.941280598157173" />
+      <entry key="S2" value="1.9851534654556289" />
+      <entry key="S5" value="1.9940479320367885" />
+      <entry key="S10" value="1.9970789615328242" />
+      <entry key="S30" value="2.037546728900234" />
+      <entry key="S60" value="2.195819352740343" />
+      <entry key="M2" value="2.4428273037760415" />
+      <entry key="M5" value="2.7219903669380163" />
+      <entry key="M10" value="2.8497089470005688" />
+      <entry key="M15" value="2.897114111775134" />
+      <entry key="M30" value="2.9471620036679465" />
+      <entry key="H1" value="2.9732227118989187" />
+      <entry key="H2" value="2.986520564140813" />
+      <entry key="H4" value="2.9932374298871713" />
+      <entry key="D1" value="2.9988697178909742" />
+      <entry key="W1" value="2.9998384529037034" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -134,7 +118,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/nabuntu/IdeaProjects/EPFC-analysis-and-design-project/03_observable/03_nab_version",
+    "last_opened_file_path": "/home/nabuntu/IdeaProjects/EPFC-analysis-and-design-project/04_a_property",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
@@ -144,12 +128,14 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/04_a_property" />
       <recent name="$PROJECT_DIR$/03_observable" />
       <recent name="$PROJECT_DIR$/02_view_n_model" />
       <recent name="$PROJECT_DIR$/01_without_architecture" />
       <recent name="$PROJECT_DIR$/01_without_architecture/counter_00_nab_version" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/04_a_property" />
       <recent name="$PROJECT_DIR$/03_observable" />
     </key>
   </component>
