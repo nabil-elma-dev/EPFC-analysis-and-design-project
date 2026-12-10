@@ -1,7 +1,6 @@
 package counter;
 
 import counter.model.Counter;
-import counter.tools.Logger;
 import counter.view.MainView;
 import javafx.application.Application;
 import javafx.scene.Scene;
@@ -14,7 +13,6 @@ public class CounterApp extends Application {
         Counter model = new Counter("My Counter");
         MainView view = new MainView(model); // la CounterView s'abonnera au modèle
 
-        model.addObserver(new Logger()); // On abonne un Logger au modèle
 
         createScene(stage, view);
         stage.show();

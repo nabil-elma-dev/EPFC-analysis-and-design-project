@@ -1,6 +1,7 @@
 package counter.view;
 
 import counter.model.Counter;
+import javafx.beans.value.ChangeListener;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
@@ -14,7 +15,7 @@ import javafx.scene.paint.Color;
 import java.util.Observable;
 import java.util.Observer;
 
-public class CounterView extends VBox implements Observer {
+public class CounterView extends VBox {
     private final Counter counter;
 
     private final Label lblValue = new Label();
@@ -27,9 +28,6 @@ public class CounterView extends VBox implements Observer {
 
     public CounterView(Counter counter) {
         this.counter = counter;
-
-        this.counter.addObserver(this);
-
         this.getChildren().add(layoutControls());
         addListeners();
         manageButtons();
@@ -120,14 +118,11 @@ public class CounterView extends VBox implements Observer {
             errName.setManaged(!isValidName);
             manageButtons();
         });
-    }
 
-    @Override
-    public void update(Observable o, Object arg) {
-        if(arg == Counter.CounterChangeType.VALUE_CHANGED) {
+        counter.valueProperty().addListener((obs, oldVal, newVal) -> {
             lblValue.setText(String.valueOf(counter.getValue()));
-        }
-        manageButtons();
+            manageButtons();
+        });
     }
 
     private void manageButtons() {
